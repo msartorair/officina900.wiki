@@ -1,3 +1,8 @@
-# Welcome to the officina900 wiki!
+# Accedere a WordPress
+Per gestire il sito, ovvero per aggiornare i contenuti, è necessario accedere al pannello di controllo di WordPress autenticandosi con le proprie credenziali. Aprire il link [https://officina900.unipr.it/wp-login.php](https://officina900.unipr.it/wp-login.php) e inserire il nome utente (solitamente del tipo nome.cognome) e la password scelta in fase di registrazione, quindi cliccare su `Login`. Si consiglia l'utilizzo di un browser web evergreen come [Google Chrome](https://www.google.com/intl/it_it/chrome/), [Mozilla Firefox](https://www.mozilla.org/it/firefox/new/), [Opera](https://www.opera.com/it), [Microsoft Edge](https://www.microsoft.com/it-it/edge).
 
-## M
+## Password smarrita
+In caso di smarrimento della password è necessario cliccare su `Password dimenticata?` nella schermata visualizzatile al link [https://officina900.unipr.it/wp-login.php](https://officina900.unipr.it/wp-login.php), quindi inserire il nome utente oppure l'indirizzo e-mail associato all'account (solitamente quello istituzionale del tipo nome.cognome@unipr.it). Cliccando su `Ottieni una nuova password`, si riceverà un link per la reimpostazione della password sull'indirizzo e-mail associato all'account.
+
+## Creazione account
+Qualora si voglia aggiungere un nuovo collaboratore abilitato all'editing del sito è necessario che uno degli amministratori del sito crei un nuovo account dalla sezione `Utenti` > `Aggiungi nuovo`. Non è consentita l'autoregistrazione al sito.
