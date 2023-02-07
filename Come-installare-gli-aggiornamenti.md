@@ -11,4 +11,4 @@ Successivamente compare una schermata nella quale è necessario inserire i segue
 * nome utente FTP/SSH;
 * password FTP/SSH.
 
-Gli altri campi non vanno compilati. Al termine cliccare su `Procedi` e attendere l'aggiornamento.
+Gli altri campi non vanno compilati. Al termine cliccare su `Procedi` e attendere il completamento dell'aggiornamento.
